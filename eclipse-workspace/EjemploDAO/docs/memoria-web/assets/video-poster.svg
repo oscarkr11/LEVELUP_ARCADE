@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#202124"/>
+  <rect x="70" y="60" width="1140" height="600" rx="18" fill="#f7f4ef"/>
+  <rect x="110" y="105" width="300" height="36" rx="6" fill="#145c52"/>
+  <rect x="110" y="178" width="1060" height="92" rx="10" fill="#dcebe6"/>
+  <rect x="110" y="302" width="310" height="220" rx="10" fill="#ffffff" stroke="#d8d4cc"/>
+  <rect x="485" y="302" width="310" height="220" rx="10" fill="#ffffff" stroke="#d8d4cc"/>
+  <rect x="860" y="302" width="310" height="220" rx="10" fill="#ffffff" stroke="#d8d4cc"/>
+  <circle cx="640" cy="360" r="72" fill="#c25738"/>
+  <path d="M620 322l78 38-78 38z" fill="#ffffff"/>
+  <text x="640" y="598" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#202124">Video demostrativo del sistema</text>
+</svg>

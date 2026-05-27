@@ -1,0 +1,7 @@
+2026-05-22T09:48:14.412204300 - Error insertando producto: Access denied for user 'root'@'localhost' (using password: NO)
+2026-05-22T10:04:27.657288600 - Error insertando producto: Cannot add or update a child row: a foreign key constraint fails (`levelup_arcade`.`productos`, CONSTRAINT `productos_ibfk_1` FOREIGN KEY (`categoria_id`) REFERENCES `categorias` (`id_categoria`))
+2026-05-22T10:35:06.888542100 - Error insertando producto
+2026-05-22T10:38:37.969032900 - Cliente actualizado
+2026-05-26T10:34:06.571150300 - Password migrada a hash seguro
+2026-05-26T10:38:27.805750400 - Password migrada a hash seguro
+2026-05-26T13:00:15.138424400 - Error insertando producto

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentacion final del proyecto</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <script defer src="assets/main.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">Memoria del Proyecto</a>
+        <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+        <nav class="site-nav" aria-label="Navegacion principal">
+            <a href="index.html">Inicio</a>
+            <a href="fases/fase-1.html">Fases</a>
+            <a class="active" href="presentacion.html">Presentacion</a>
+        </nav>
+    </header>
+    <main>
+        <section class="section split">
+            <div>
+                <p class="eyebrow">Cierre del proyecto</p>
+                <h1>Presentacion final</h1>
+                <p>
+                    Esta seccion resume el resultado del trabajo realizado y permite visualizar una
+                    demostracion del funcionamiento del sistema. Sirve como apoyo para la defensa
+                    oral del proyecto y como punto de cierre de la memoria.
+                </p>
+            </div>
+            <aside class="highlight-box">
+                <h3>Contenido de la presentacion</h3>
+                <ul class="check-list">
+                    <li>Resumen del problema y objetivos.</li>
+                    <li>Explicacion de las fases de desarrollo.</li>
+                    <li>Demostracion de funcionalidades.</li>
+                    <li>Conclusiones y mejoras futuras.</li>
+                </ul>
+            </aside>
+        </section>
+
+        <section class="section">
+            <p class="eyebrow">Demo</p>
+            <h2>Video demostrativo</h2>
+            <div class="video-wrap">
+                <video controls poster="assets/video-poster.svg" data-video-check="#video-fallback">
+                    <source src="assets/video-demostrativo.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div id="video-fallback" class="video-fallback">
+                <h3>Guion para el video demostrativo</h3>
+                <p>Coloca el archivo final como <strong>assets/video-demostrativo.mp4</strong> para que se reproduzca aqui.</p>
+                <ul class="check-list">
+                    <li>Inicio: presentar el objetivo del sistema.</li>
+                    <li>Recorrido: mostrar la pantalla principal y las funciones clave.</li>
+                    <li>Operacion: realizar una accion completa de ejemplo.</li>
+                    <li>Resultado: explicar la salida obtenida y su utilidad.</li>
+                    <li>Cierre: mencionar conclusiones y mejoras futuras.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <p class="eyebrow">Conclusiones</p>
+            <h2>Resultados finales</h2>
+            <div class="media-grid">
+                <article class="media-card">
+                    <div class="placeholder-shot">Sistema funcional</div>
+                    <div><h3>Producto obtenido</h3><p>Se alcanzo una version funcional capaz de cubrir las necesidades definidas al inicio.</p></div>
+                </article>
+                <article class="media-card">
+                    <div class="placeholder-shot">Documentacion</div>
+                    <div><h3>Memoria web</h3><p>La informacion queda organizada en paginas independientes y faciles de consultar.</p></div>
+                </article>
+                <article class="media-card">
+                    <div class="placeholder-shot">Mejoras</div>
+                    <div><h3>Trabajo futuro</h3><p>El sistema puede ampliarse con nuevas funciones, mejoras visuales y pruebas adicionales.</p></div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>Memoria web generada para la presentacion final del proyecto.</p>
+    </footer>
+</body>
+</html>
